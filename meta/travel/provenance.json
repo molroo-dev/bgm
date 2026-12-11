@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "files": {
+    "amazon.mp3": {
+      "sha256": "700f5dc427181002c0cd9f6011c6355dfaab4e5c4680f27b30ddf56153e06f47",
+      "bytes": 1821207,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "antarctica.mp3": {
+      "sha256": "4bb82fc7de49918eb1b11201297d6f3dcfc10e038f1ba015b9331312b1b5b08d",
+      "bytes": 1571454,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "balloon.mp3": {
+      "sha256": "24728bd67731ac742949d752dc080984b2fdca31bd025b4d763f53039aeedb2d",
+      "bytes": 1841836,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "blue-lagoon.mp3": {
+      "sha256": "8c900dc5e0d314b781bc17c4238822addcb1346ad578de9901ec7e2f6c81b635",
+      "bytes": 1602269,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v002",
+        "commit": "b6d9a1237bb9441ddbaf4271a83211eea6c3267a"
+      }
+    },
+    "boat.mp3": {
+      "sha256": "01b1340678833220e9c8b50d146cacf84717a963f93a34c8646cf5c9b0a28fe1",
+      "bytes": 1862493,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "cebu.mp3": {
+      "sha256": "13e1e9a116d8ab06deeaa35d8b95e556d47fe75aba153fc7a32014052181f6f6",
+      "bytes": 2053041,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "coral.mp3": {
+      "sha256": "c805d08ffd5c2d66c7a2267376e382a08b540beed3f6081e4d9741d1ad2dbb38",
+      "bytes": 1731697,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "desert.mp3": {
+      "sha256": "7b3387f5fc03c1890cb3bd3bc13f2c7cc7bbca351675ff124884ef9986c7d10c",
+      "bytes": 1660730,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "everest.mp3": {
+      "sha256": "67a046a20e530925ba46643c433c9ec8776f2c3c23f6701481b911bc9aa7ca0a",
+      "bytes": 1655229,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "firefly.mp3": {
+      "sha256": "d7eeaca9d029b897eb361d2761ab54749b76343776cca329e091856efd05e27d",
+      "bytes": 1636651,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "gondola.mp3": {
+      "sha256": "5cfce62a51ed29cd3a3367bb6c7e1cb66e24e3067e17425b5d8684138a8d7c40",
+      "bytes": 1704069,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "great-wall.mp3": {
+      "sha256": "db90a8f96eb491d1836cc67bb5b2948ae43c39feede40c2ad435a39cc878bc97",
+      "bytes": 1925123,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "hollywood.mp3": {
+      "sha256": "37c1cf9d0e41690af811b0f2abe8b9c3d16c3345941688017009aa23ddf2f550",
+      "bytes": 1777327,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "india.mp3": {
+      "sha256": "4acdf446ebb940a1fbe70a1ad844710c1638547b9b08a6283d068f262bd507e6",
+      "bytes": 1869787,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "machu-picchu.mp3": {
+      "sha256": "4893e0e88bc47cedc029065d6605e040a67c6c3c55e7ea5008c1d616b58491f7",
+      "bytes": 1650313,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v002",
+        "commit": "b6d9a1237bb9441ddbaf4271a83211eea6c3267a"
+      }
+    },
+    "mojito.mp3": {
+      "sha256": "da70bfb8cee15b25e6caaa47b46363b2fd9e64099f69bd3fc6fa4bada02922ad",
+      "bytes": 1522112,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "morocco.mp3": {
+      "sha256": "4299f20e531682d2aa8e335c8b4cdc2a998d8bac9e5c621a4a4af7b159a3703b",
+      "bytes": 1870746,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "namibia.mp3": {
+      "sha256": "0cf5a6e68c52ce8626a948482e2871588907d100b4c7e6d2ea7de68e214c8f23",
+      "bytes": 1503746,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "petra.mp3": {
+      "sha256": "5d5b8e630f4e0a2fd64c7c1d327718314ae0c0c8256764909bfa642d387b4b4b",
+      "bytes": 1659714,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v002",
+        "commit": "b6d9a1237bb9441ddbaf4271a83211eea6c3267a"
+      }
+    },
+    "prague.mp3": {
+      "sha256": "7db3e1dc1ddccfc6649d67910b8cddd7bfb72e0a8495355af2d431fe12cc71e9",
+      "bytes": 1667906,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v002",
+        "commit": "b6d9a1237bb9441ddbaf4271a83211eea6c3267a"
+      }
+    },
+    "pyramid.mp3": {
+      "sha256": "4b63e81149255002e9a758c4990b5a6205f5ac0c47640b0292acc90bb614f683",
+      "bytes": 1892994,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "river.mp3": {
+      "sha256": "8e1f0b9dec5d08e42688e09167cef6d932d0cf2e9b4a54f3c05da6b7b2922210",
+      "bytes": 1811821,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "safari.mp3": {
+      "sha256": "b99a0add5b1d0a25e0d16888204df0301b561d744342e9012e895571f8d6e2c7",
+      "bytes": 1868708,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "santorini.mp3": {
+      "sha256": "76e06b5ea8e778775f8df8b62ebd54f4ed41bf5e017dc6418662431187a6f9c6",
+      "bytes": 1708415,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "station.mp3": {
+      "sha256": "7d0a75211dd0abfee965c5440d645c8eb2a444f09d4b01aa5a08c86b746956ce",
+      "bytes": 1857740,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "tuvalu.mp3": {
+      "sha256": "83e910f13456c24e0d358caf4f50e7ebedbc9fa5a702965720a444f9f714eefd",
+      "bytes": 1896578,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "volcano.mp3": {
+      "sha256": "e856f041851af88d276b605356dd26b0d0159ceaa779b2ce91fa0d19a744aa67",
+      "bytes": 1719495,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    },
+    "windmill.mp3": {
+      "sha256": "aa9ba3635a1fc59ca64b7dc7216c029ede0eff814024300d75b34d0607bdd949",
+      "bytes": 1924294,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-travel-bgm/v001",
+        "commit": "3d9be821232edcdb342f03441893f128bb291ac9"
+      }
+    }
+  }
+}
